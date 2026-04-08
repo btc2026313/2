@@ -1,0 +1,13 @@
+<script src="https://cdn.jsdelivr.net/npm/qrcode/build/qrcode.min.js"></script>
+
+<canvas id="qrcode"></canvas>
+
+<script>
+QRCode.toCanvas(document.getElementById('qrcode'), 
+  'https://btc2026313.github.io/1/', 
+  function (error) {
+    if (error) console.error(error)
+    console.log('二维码生成成功');
+  }
+);
+</script>
